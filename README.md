@@ -1122,6 +1122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3366-minimum-array-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3366-minimum-array-sum) |
 | [3388-count-beautiful-splits-in-an-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3388-count-beautiful-splits-in-an-array) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhiltomar2712/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/nikhiltomar2712/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -3204,6 +3205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3292-minimum-number-of-valid-strings-to-form-target-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3292-minimum-number-of-valid-strings-to-form-target-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/nikhiltomar2712/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3449-maximize-the-minimum-game-score](https://github.com/nikhiltomar2712/leetcode/tree/master/3449-maximize-the-minimum-game-score) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -4011,6 +4013,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii) |
 | [3242-design-neighbor-sum-service](https://github.com/nikhiltomar2712/leetcode/tree/master/3242-design-neighbor-sum-service) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/nikhiltomar2712/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
