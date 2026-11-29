@@ -1123,6 +1123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3366-minimum-array-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3366-minimum-array-sum) |
 | [3388-count-beautiful-splits-in-an-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3388-count-beautiful-splits-in-an-array) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhiltomar2712/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/nikhiltomar2712/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -2161,6 +2162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3351-sum-of-good-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
+| [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/nikhiltomar2712/leetcode/tree/master/3447-assign-elements-to-groups-with-constraints) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/nikhiltomar2712/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nikhiltomar2712/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -4528,6 +4530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3348-smallest-divisible-digit-product-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3352-count-k-reducible-numbers-less-than-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3352-count-k-reducible-numbers-less-than-n) |
 | [3360-stone-removal-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3360-stone-removal-game) |
+| [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhiltomar2712/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -5454,6 +5457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhiltomar2712/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nikhiltomar2712/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
