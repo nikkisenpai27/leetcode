@@ -1669,6 +1669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3352-count-k-reducible-numbers-less-than-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3352-count-k-reducible-numbers-less-than-n) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
+| [3399-smallest-substring-with-identical-characters-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3399-smallest-substring-with-identical-characters-ii) |
 | [3448-count-substrings-divisible-by-last-digit](https://github.com/nikhiltomar2712/leetcode/tree/master/3448-count-substrings-divisible-by-last-digit) |
 | [3498-reverse-degree-of-a-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -2823,6 +2824,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3292-minimum-number-of-valid-strings-to-form-target-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3292-minimum-number-of-valid-strings-to-form-target-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3350-adjacent-increasing-subarrays-detection-ii) |
+| [3399-smallest-substring-with-identical-characters-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3399-smallest-substring-with-identical-characters-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3449-maximize-the-minimum-game-score](https://github.com/nikhiltomar2712/leetcode/tree/master/3449-maximize-the-minimum-game-score) |
 | [3488-closest-equal-element-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3488-closest-equal-element-queries) |
