@@ -4531,6 +4531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3352-count-k-reducible-numbers-less-than-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3352-count-k-reducible-numbers-less-than-n) |
 | [3360-stone-removal-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3360-stone-removal-game) |
 | [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
+| [3405-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhiltomar2712/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -6188,6 +6189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/nikhiltomar2712/leetcode/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3312-sorted-gcd-pair-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3352-count-k-reducible-numbers-less-than-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3352-count-k-reducible-numbers-less-than-n) |
+| [3405-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Reservoir Sampling
 |  |
@@ -7283,6 +7285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/nikhiltomar2712/leetcode/tree/master/1830-minimum-number-of-operations-to-make-string-sorted) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/nikhiltomar2712/leetcode/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2514-count-anagrams](https://github.com/nikhiltomar2712/leetcode/tree/master/2514-count-anagrams) |
+| [3405-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
