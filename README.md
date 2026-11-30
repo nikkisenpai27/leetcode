@@ -1674,6 +1674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3399-smallest-substring-with-identical-characters-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3399-smallest-substring-with-identical-characters-ii) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3448-count-substrings-divisible-by-last-digit](https://github.com/nikhiltomar2712/leetcode/tree/master/3448-count-substrings-divisible-by-last-digit) |
+| [3455-shortest-matching-substring](https://github.com/nikhiltomar2712/leetcode/tree/master/3455-shortest-matching-substring) |
 | [3498-reverse-degree-of-a-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -2831,6 +2832,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3399-smallest-substring-with-identical-characters-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3399-smallest-substring-with-identical-characters-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3449-maximize-the-minimum-game-score](https://github.com/nikhiltomar2712/leetcode/tree/master/3449-maximize-the-minimum-game-score) |
+| [3455-shortest-matching-substring](https://github.com/nikhiltomar2712/leetcode/tree/master/3455-shortest-matching-substring) |
 | [3488-closest-equal-element-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3488-closest-equal-element-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -5616,6 +5618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/nikhiltomar2712/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3455-shortest-matching-substring](https://github.com/nikhiltomar2712/leetcode/tree/master/3455-shortest-matching-substring) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -6543,6 +6546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3292-minimum-number-of-valid-strings-to-form-target-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3292-minimum-number-of-valid-strings-to-form-target-ii) |
+| [3455-shortest-matching-substring](https://github.com/nikhiltomar2712/leetcode/tree/master/3455-shortest-matching-substring) |
 ## Hash Function
 |  |
 | ------- |
