@@ -14,3 +14,5 @@ function hasSpecialSubstring(s: string, k: number): boolean {
 
   return runLength === k;
 }
+
+//ありがとうございます　
