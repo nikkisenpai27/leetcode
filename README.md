@@ -1677,6 +1677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3448-count-substrings-divisible-by-last-digit](https://github.com/nikhiltomar2712/leetcode/tree/master/3448-count-substrings-divisible-by-last-digit) |
 | [3455-shortest-matching-substring](https://github.com/nikhiltomar2712/leetcode/tree/master/3455-shortest-matching-substring) |
 | [3456-find-special-substring-of-length-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3456-find-special-substring-of-length-k) |
+| [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -2167,6 +2168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
 | [3404-count-special-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3404-count-special-subsequences) |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/nikhiltomar2712/leetcode/tree/master/3447-assign-elements-to-groups-with-constraints) |
+| [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/nikhiltomar2712/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nikhiltomar2712/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3488-closest-equal-element-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3488-closest-equal-element-queries) |
@@ -3215,6 +3217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3449-maximize-the-minimum-game-score](https://github.com/nikhiltomar2712/leetcode/tree/master/3449-maximize-the-minimum-game-score) |
 | [3457-eat-pizzas](https://github.com/nikhiltomar2712/leetcode/tree/master/3457-eat-pizzas) |
+| [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -3508,6 +3511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3367-maximize-sum-of-weights-after-edge-removals](https://github.com/nikhiltomar2712/leetcode/tree/master/3367-maximize-sum-of-weights-after-edge-removals) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3457-eat-pizzas](https://github.com/nikhiltomar2712/leetcode/tree/master/3457-eat-pizzas) |
+| [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/nikhiltomar2712/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -4940,6 +4944,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/nikhiltomar2712/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3448-count-substrings-divisible-by-last-digit](https://github.com/nikhiltomar2712/leetcode/tree/master/3448-count-substrings-divisible-by-last-digit) |
+| [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3489-zero-array-transformation-iv](https://github.com/nikhiltomar2712/leetcode/tree/master/3489-zero-array-transformation-iv) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3524-find-x-value-of-array-i) |
