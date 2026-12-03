@@ -2,76 +2,103 @@ import java.util.*;
 
 class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
-        // Step 1: Assign unique group IDs to items that have no group
-        int groupId = m;
+        // 1. Assign unique group IDs to ungrouped items
+        int totalGroups = m;
         for (int i = 0; i < n; i++) {
             if (group[i] == -1) {
-                group[i] = groupId++;
+                group[i] = totalGroups++;
             }
         }
 
-        // Step 2: Build graphs and indegrees
-        // Item graph (within the same group)
-        List<Integer>[] itemGraph = new ArrayList[n];
+        // 2. Build the group-level dependency graph
+        List<List<Integer>> groupGraph = new ArrayList<>();
+        int[] groupIndegree = new int[totalGroups];
+        for (int i = 0; i < totalGroups; i++) {
+            groupGraph.add(new ArrayList<>());
+        }
+
+        // 3. Build the item-level dependency graph (only for items within the same group)
+        List<List<Integer>> itemGraph = new ArrayList<>();
         int[] itemIndegree = new int[n];
-        // Group graph
-        List<Integer>[] groupGraph = new ArrayList[groupId];
-        int[] groupIndegree = new int[groupId];
+        for (int i = 0; i < n; i++) {
+            itemGraph.add(new ArrayList<>());
+        }
 
         for (int i = 0; i < n; i++) {
-            itemGraph[i] = new ArrayList<>();
-        }
-        for (int i = 0; i < groupId; i++) {
-            groupGraph[i] = new ArrayList<>();
-        }
-
-        // Group items by their group
-        List<Integer>[] groupItems = new ArrayList[groupId];
-        for (int i = 0; i < groupId; i++) {
-            groupItems[i] = new ArrayList<>();
-        }
-        for (int i = 0; i < n; i++) {
-            groupItems[group[i]].add(i);
-        }
-
-        // Build edges
-        for (int curr = 0; curr < n; curr++) {
-            for (int prev : beforeItems.get(curr)) {
-                if (group[curr] == group[prev]) {
-                    // Same group → item-level dependency
-                    itemGraph[prev].add(curr);
-                    itemIndegree[curr]++;
+            for (int prev : beforeItems.get(i)) {
+                if (group[i] == group[prev]) {
+                    // Same group -> item dependency
+                    itemGraph.get(prev).add(i);
+                    itemIndegree[i]++;
                 } else {
-                    // Different groups → group-level dependency
-                    groupGraph[group[prev]].add(group[curr]);
-                    groupIndegree[group[curr]]++;
+                    // Different groups -> group dependency
+                    groupGraph.get(group[prev]).add(group[i]);
+                    groupIndegree[group[i]]++;
                 }
             }
         }
 
-        // Step 3: Topological sort of groups
-        List<Integer> groupOrder = topologicalSort(groupGraph, groupIndegree, groupId);
-        if (groupOrder.isEmpty()) {
-            return new int[0];
+        // 4. Topological sort for groups
+        List<Integer> groupOrder = topologicalSort(groupGraph, groupIndegree, totalGroups);
+        if (groupOrder.size() != totalGroups) {
+            return new int[0]; // Cycle detected in group dependencies
         }
 
-        // Step 4: Topological sort of items inside each group
+        // 5. For each group in order, topologically sort its items
         List<Integer> result = new ArrayList<>();
         for (int g : groupOrder) {
-            List<Integer> itemsInGroup = groupItems[g];
-            List<Integer> itemOrder = topologicalSort(itemGraph, itemIndegree, itemsInGroup);
-            if (itemOrder.size() != itemsInGroup.size()) {
-                return new int[0]; // cycle inside the group
+            List<Integer> itemsInGroup = new ArrayList<>();
+            for (int i = 0; i < n; i++) {
+                if (group[i] == g) {
+                    itemsInGroup.add(i);
+                }
             }
-            result.addAll(itemOrder);
+
+            // Map original item IDs to local indices for the sub-graph
+            Map<Integer, Integer> localIndex = new HashMap<>();
+            for (int i = 0; i < itemsInGroup.size(); i++) {
+                localIndex.put(itemsInGroup.get(i), i);
+            }
+
+            // Build local item graph for this group
+            List<List<Integer>> localItemGraph = new ArrayList<>();
+            int[] localIndegree = new int[itemsInGroup.size()];
+            for (int i = 0; i < itemsInGroup.size(); i++) {
+                localItemGraph.add(new ArrayList<>());
+            }
+
+            for (int item : itemsInGroup) {
+                for (int prev : beforeItems.get(item)) {
+                    // Only consider dependencies within the same group
+                    if (group[prev] == g) {
+                        int u = localIndex.get(prev);
+                        int v = localIndex.get(item);
+                        localItemGraph.get(u).add(v);
+                        localIndegree[v]++;
+                    }
+                }
+            }
+
+            // Topological sort for items within the group
+            List<Integer> sortedLocalOrder = topologicalSort(localItemGraph, localIndegree, itemsInGroup.size());
+            if (sortedLocalOrder.size() != itemsInGroup.size()) {
+                return new int[0]; // Cycle detected within a group's items
+            }
+
+            // Map local indices back to original item IDs and add to result
+            for (int localIdx : sortedLocalOrder) {
+                result.add(itemsInGroup.get(localIdx));
+            }
         }
 
-        return result.stream().mapToInt(Integer::intValue).toArray();
+        // Convert List<Integer> to int[]
+        return result.stream().mapToInt(i -> i).toArray();
     }
 
-    private List<Integer> topologicalSort(List<Integer>[] graph, int[] indegree, int totalNodes) {
+    // Generic Kahn's algorithm for topological sort
+    private List<Integer> topologicalSort(List<List<Integer>> graph, int[] indegree, int size) {
         Queue<Integer> queue = new LinkedList<>();
-        for (int i = 0; i < totalNodes; i++) {
+        for (int i = 0; i < size; i++) {
             if (indegree[i] == 0) {
                 queue.offer(i);
             }
@@ -79,33 +106,12 @@ class Solution {
 
         List<Integer> order = new ArrayList<>();
         while (!queue.isEmpty()) {
-            int u = queue.poll();
-            order.add(u);
-            for (int v : graph[u]) {
-                if (--indegree[v] == 0) {
-                    queue.offer(v);
-                }
-            }
-        }
-        return order.size() == totalNodes ? order : new ArrayList<>();
-    }
-
-    // Overloaded version that only considers a subset of nodes
-    private List<Integer> topologicalSort(List<Integer>[] graph, int[] indegree, List<Integer> nodes) {
-        Queue<Integer> queue = new LinkedList<>();
-        for (int node : nodes) {
-            if (indegree[node] == 0) {
-                queue.offer(node);
-            }
-        }
-
-        List<Integer> order = new ArrayList<>();
-        while (!queue.isEmpty()) {
-            int u = queue.poll();
-            order.add(u);
-            for (int v : graph[u]) {
-                if (--indegree[v] == 0) {
-                    queue.offer(v);
+            int curr = queue.poll();
+            order.add(curr);
+            for (int next : graph.get(curr)) {
+                indegree[next]--;
+                if (indegree[next] == 0) {
+                    queue.offer(next);
                 }
             }
         }
