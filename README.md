@@ -1768,6 +1768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1934-confirmation-rate](https://github.com/nikhiltomar2712/leetcode/tree/master/1934-confirmation-rate) |
 | [1965-employees-with-missing-information](https://github.com/nikhiltomar2712/leetcode/tree/master/1965-employees-with-missing-information) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/nikhiltomar2712/leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
+| [3580-find-consistently-improving-employees](https://github.com/nikhiltomar2712/leetcode/tree/master/3580-find-consistently-improving-employees) |
 ## Hash Table
 |  |
 | ------- |
