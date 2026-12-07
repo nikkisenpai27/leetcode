@@ -1166,6 +1166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/nikhiltomar2712/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
+| [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -3262,6 +3263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3588-find-maximum-area-of-a-triangle](https://github.com/nikhiltomar2712/leetcode/tree/master/3588-find-maximum-area-of-a-triangle) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nikhiltomar2712/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -4608,6 +4610,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/nikhiltomar2712/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
+| [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/nikhiltomar2712/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -5439,6 +5442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3585-find-weighted-median-node-in-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3585-find-weighted-median-node-in-tree) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
+| [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nikhiltomar2712/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -5550,6 +5554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3503-longest-palindrome-after-substring-concatenation-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3503-longest-palindrome-after-substring-concatenation-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/nikhiltomar2712/leetcode/tree/master/3588-find-maximum-area-of-a-triangle) |
+| [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
