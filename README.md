@@ -1162,6 +1162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
+| [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -2202,6 +2203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/nikhiltomar2712/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3583-count-special-triplets](https://github.com/nikhiltomar2712/leetcode/tree/master/3583-count-special-triplets) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/nikhiltomar2712/leetcode/tree/master/3588-find-maximum-area-of-a-triangle) |
+| [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
@@ -4594,6 +4596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/nikhiltomar2712/leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/nikhiltomar2712/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -5460,6 +5463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/nikhiltomar2712/leetcode/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
 | [3102-minimize-manhattan-distances](https://github.com/nikhiltomar2712/leetcode/tree/master/3102-minimize-manhattan-distances) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/nikhiltomar2712/leetcode/tree/master/3588-find-maximum-area-of-a-triangle) |
+| [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 ## Rejection Sampling
 |  |
 | ------- |
