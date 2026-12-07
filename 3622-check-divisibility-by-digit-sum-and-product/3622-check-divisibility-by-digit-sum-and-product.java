@@ -1,17 +1,15 @@
 class Solution {
     public boolean checkDivisibility(int n) {
-        int sum = 0;
-        int product = 1;
-        int temp = n;
+        int sum = 0, product = 1;
+        int original = n;  // Save original value before modifying n
         
-        while (temp > 0) {
-            int digit = temp % 10;
+        while (n > 0) {
+            int digit = n % 10;
             sum += digit;
             product *= digit;
-            temp /= 10;
+            n /= 10;
         }
         
-        int total = sum + product;
-        return n % total == 0;
+        return original % (sum + product) == 0;
     }
 }
