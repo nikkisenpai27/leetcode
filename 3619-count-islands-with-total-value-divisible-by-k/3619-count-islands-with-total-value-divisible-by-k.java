@@ -1,38 +1,32 @@
 class Solution {
-    private int m, n;
-    private int[][] grid;
-    private final int[] dirs = {-1, 0, 1, 0, -1};
-
     public int countIslands(int[][] grid, int k) {
-        m = grid.length;
-        n = grid[0].length;
-        this.grid = grid;
-        int ans = 0;
-
+        int m = grid.length, n = grid[0].length;
+        int count = 0;
+        
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
                 if (grid[i][j] > 0) {
-                    long sum = dfs(i, j);
+                    long sum = dfs(grid, i, j, m, n);
                     if (sum % k == 0) {
-                        ans++;
+                        count++;
                     }
                 }
             }
         }
-        return ans;
+        return count;
     }
-
-    private long dfs(int i, int j) {
-        long s = grid[i][j];
-        grid[i][j] = 0;  // mark visited
-
-        for (int d = 0; d < 4; d++) {
-            int x = i + dirs[d];
-            int y = j + dirs[d + 1];
-            if (x >= 0 && x < m && y >= 0 && y < n && grid[x][y] > 0) {
-                s += dfs(x, y);
-            }
+    
+    private long dfs(int[][] grid, int r, int c, int m, int n) {
+        if (r < 0 || r >= m || c < 0 || c >= n || grid[r][c] == 0) {
+            return 0;
         }
-        return s;
+        int value = grid[r][c];
+        grid[r][c] = 0; // Mark as visited (sink the island)
+        long sum = value;
+        sum += dfs(grid, r + 1, c, m, n);
+        sum += dfs(grid, r - 1, c, m, n);
+        sum += dfs(grid, r, c + 1, m, n);
+        sum += dfs(grid, r, c - 1, m, n);
+        return sum;
     }
 }
