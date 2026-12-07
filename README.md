@@ -1164,6 +1164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -3256,6 +3257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3587-minimum-adjacent-swaps-to-alternate-parity](https://github.com/nikhiltomar2712/leetcode/tree/master/3587-minimum-adjacent-swaps-to-alternate-parity) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/nikhiltomar2712/leetcode/tree/master/3588-find-maximum-area-of-a-triangle) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nikhiltomar2712/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -3553,6 +3555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/nikhiltomar2712/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -4598,6 +4601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/nikhiltomar2712/leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/nikhiltomar2712/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -6790,6 +6794,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/nikhiltomar2712/leetcode/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [3227-vowels-game-in-a-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3227-vowels-game-in-a-string) |
 | [3283-maximum-number-of-moves-to-kill-all-pawns](https://github.com/nikhiltomar2712/leetcode/tree/master/3283-maximum-number-of-moves-to-kill-all-pawns) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 ## Eulerian Circuit
 |  |
 | ------- |
