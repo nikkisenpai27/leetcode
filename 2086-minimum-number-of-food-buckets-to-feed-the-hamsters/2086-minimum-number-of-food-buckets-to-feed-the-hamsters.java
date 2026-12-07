@@ -1,15 +1,26 @@
 class Solution {
     public int minimumBuckets(String hamsters) {
-        int n = hamsters.length();
+        char[] arr = hamsters.toCharArray();
         int count = 0;
-        for (int i = 0; i < n; i++) {
-            if (hamsters.charAt(i) == 'H') {
-                if (i + 1 < n && hamsters.charAt(i + 1) == '.') {
+        
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == 'H') {
+                // If already fed by a bucket on the left, skip
+                if (i > 0 && arr[i - 1] == 'B') {
+                    continue;
+                }
+                // Prefer placing a bucket on the right
+                if (i + 1 < arr.length && arr[i + 1] == '.') {
+                    arr[i + 1] = 'B';
                     count++;
-                    i += 2;
-                } else if (i - 1 >= 0 && hamsters.charAt(i - 1) == '.') {
+                } 
+                // Otherwise try the left
+                else if (i > 0 && arr[i - 1] == '.') {
+                    arr[i - 1] = 'B';
                     count++;
-                } else {
+                } 
+                // No valid placement
+                else {
                     return -1;
                 }
             }
