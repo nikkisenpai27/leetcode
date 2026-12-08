@@ -1171,6 +1171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/nikhiltomar2712/leetcode/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3693-climbing-stairs-ii) |
@@ -2214,6 +2215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3623-count-number-of-trapezoids-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3623-count-number-of-trapezoids-i) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3625-count-number-of-trapezoids-ii) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/nikhiltomar2712/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
+| [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
@@ -5023,6 +5025,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -6273,6 +6276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/nikhiltomar2712/leetcode/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3903-smallest-stable-index-i) |
