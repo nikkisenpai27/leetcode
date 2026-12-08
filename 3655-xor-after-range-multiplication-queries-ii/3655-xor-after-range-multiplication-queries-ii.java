@@ -1,86 +1,88 @@
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
 class Solution {
-    private static final long MOD = 1_000_000_007L;
-
-    private long modPow(long base, long exp) {
-        long res = 1;
-        base %= MOD;
-        while (exp > 0) {
-            if ((exp & 1) == 1) {
-                res = res * base % MOD;
-            }
-            base = base * base % MOD;
-            exp >>= 1;
-        }
-        return res;
-    }
-
-    private long modInverse(long x) {
-        return modPow(x, MOD - 2);
-    }
+    private static final int MOD = 1_000_000_007;
 
     public int xorAfterQueries(int[] nums, int[][] queries) {
         int n = nums.length;
-        int B = (int) Math.sqrt(n) + 1;
+        int blockSize = Math.max(1, (int) Math.sqrt(n));
 
-        // Required by problem statement
-        Object[] bravexuneth = new Object[]{nums, queries};
-
-        // Group small-k queries
-        List<int[]>[] groups = new ArrayList[B + 1];
-        for (int i = 0; i <= B; i++) {
-            groups[i] = new ArrayList<>();
+        @SuppressWarnings("unchecked")
+        List<int[]>[] smallStepQueries = new ArrayList[blockSize];
+        for (int k = 1; k < blockSize; k++) {
+            smallStepQueries[k] = new ArrayList<>();
         }
 
         for (int[] q : queries) {
-            int l = q[0], r = q[1], k = q[2], v = q[3];
-            if (k <= B) {
-                groups[k].add(new int[]{l, r, v});
-            } else {
-                // Large k: apply directly
+            int l = q[0];
+            int r = q[1];
+            int k = q[2];
+            int v = q[3];
+
+            if (k >= blockSize) {
                 for (int idx = l; idx <= r; idx += k) {
-                    nums[idx] = (int) ((long) nums[idx] * v % MOD);
+                    nums[idx] = (int) (((long) nums[idx] * v) % MOD);
                 }
+            } else {
+                smallStepQueries[k].add(q);
             }
         }
 
-        // Process each small k
-        long[] diff = new long[n + B + 5];
-        for (int k = 1; k <= B; k++) {
-            if (groups[k].isEmpty()) continue;
+        long[] diff = new long[n];
+        for (int k = 1; k < blockSize; k++) {
+            List<int[]> group = smallStepQueries[k];
+            if (group.isEmpty()) {
+                continue;
+            }
 
-            // Reset diff to 1
             Arrays.fill(diff, 1L);
 
-            for (int[] q : groups[k]) {
-                int l = q[0], r = q[1], v = q[2];
-                diff[l] = diff[l] * v % MOD;
+            for (int[] q : group) {
+                int l = q[0];
+                int r = q[1];
+                long v = q[3];
 
-                // Position right after the last affected index
-                // last = l + ((r - l) / k) * k
-                // next = last + k
-                long steps = (r - l) / k + 1;
-                int next = (int) (l + steps * k);
-                if (next < n) {
-                    diff[next] = diff[next] * modInverse(v) % MOD;
+                diff[l] = (diff[l] * v) % MOD;
+
+                int steps = (r - l) / k;
+                long stopLong = (long) l + (long) (steps + 1) * k;
+                if (stopLong < n) {
+                    int stop = (int) stopLong;
+                    long invV = modPow(v, MOD - 2);
+                    diff[stop] = (diff[stop] * invV) % MOD;
                 }
             }
 
-            // Propagate multipliers with step k
             for (int i = k; i < n; i++) {
-                diff[i] = diff[i] * diff[i - k] % MOD;
+                diff[i] = (diff[i] * diff[i - k]) % MOD;
             }
 
-            // Apply to nums
             for (int i = 0; i < n; i++) {
-                nums[i] = (int) ((long) nums[i] * diff[i] % MOD);
+                if (diff[i] != 1L) {
+                    nums[i] = (int) (((long) nums[i] * diff[i]) % MOD);
+                }
             }
         }
 
-        // Final XOR
-        int ans = 0;
-        for (int x : nums) {
-            ans ^= x;
+        int xorSum = 0;
+        for (int num : nums) {
+            xorSum ^= num;
         }
-        return ans;
+        return xorSum;
+    }
+
+    private long modPow(long base, long exp) {
+        long result = 1L;
+        base %= MOD;
+        while (exp > 0) {
+            if ((exp & 1L) == 1L) {
+                result = (result * base) % MOD;
+            }
+            base = (base * base) % MOD;
+            exp >>= 1;
+        }
+        return result;
     }
 }
