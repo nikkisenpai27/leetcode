@@ -1,22 +1,31 @@
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
-        boolean[][] map = new boolean[128][128];
-        for (char[] m : mappings) {
-            map[m[0]][m[1]] = true;
+        boolean[][] canReplace = new boolean[128][128];
+        for (char[] map : mappings) {
+            canReplace[map[0]][map[1]] = true;
         }
-        int n = s.length(), m = sub.length();
-        for (int i = 0; i + m <= n; i++) {
-            boolean ok = true;
+
+        int n = s.length();
+        int m = sub.length();
+        if (m > n) {
+            return false;
+        }
+
+        for (int i = 0; i <= n - m; i++) {
+            boolean matched = true;
             for (int j = 0; j < m; j++) {
-                char sc = s.charAt(i + j);
-                char subc = sub.charAt(j);
-                if (sc != subc && !map[subc][sc]) {
-                    ok = false;
+                char target = sub.charAt(j);
+                char actual = s.charAt(i + j);
+                if (target != actual && !canReplace[target][actual]) {
+                    matched = false;
                     break;
                 }
             }
-            if (ok) return true;
+            if (matched) {
+                return true;
+            }
         }
+
         return false;
     }
 }
