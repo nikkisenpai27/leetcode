@@ -1174,6 +1174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
+| [3685-subsequence-sum-after-capping-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3693-climbing-stairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nikhiltomar2712/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -3569,6 +3570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/nikhiltomar2712/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nikhiltomar2712/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
+| [3685-subsequence-sum-after-capping-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -5027,6 +5029,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
+| [3685-subsequence-sum-after-capping-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3693-climbing-stairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -5724,6 +5727,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/nikhiltomar2712/leetcode/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
+| [3685-subsequence-sum-after-capping-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhiltomar2712/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
