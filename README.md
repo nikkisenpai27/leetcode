@@ -1713,6 +1713,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nikhiltomar2712/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3582-generate-tag-for-video-caption](https://github.com/nikhiltomar2712/leetcode/tree/master/3582-generate-tag-for-video-caption) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3703-remove-k-balanced-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3703-remove-k-balanced-substrings) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -4204,6 +4205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/nikhiltomar2712/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nikhiltomar2712/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3703-remove-k-balanced-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3703-remove-k-balanced-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -5274,6 +5276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nikhiltomar2712/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3582-generate-tag-for-video-caption](https://github.com/nikhiltomar2712/leetcode/tree/master/3582-generate-tag-for-video-caption) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3703-remove-k-balanced-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3703-remove-k-balanced-substrings) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Topological Sort
 |  |
