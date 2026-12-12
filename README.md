@@ -1178,6 +1178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3686-number-of-stable-subsequences](https://github.com/nikhiltomar2712/leetcode/tree/master/3686-number-of-stable-subsequences) |
 | [3693-climbing-stairs-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nikhiltomar2712/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
@@ -2221,6 +2222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3625-count-number-of-trapezoids-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3625-count-number-of-trapezoids-ii) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/nikhiltomar2712/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/nikhiltomar2712/leetcode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
@@ -2470,6 +2472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3585-find-weighted-median-node-in-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3585-find-weighted-median-node-in-tree) |
 | [3590-kth-smallest-path-xor-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3590-kth-smallest-path-xor-sum) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -2676,6 +2679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3585-find-weighted-median-node-in-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3585-find-weighted-median-node-in-tree) |
 | [3590-kth-smallest-path-xor-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3590-kth-smallest-path-xor-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
 |  |
@@ -4630,6 +4634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/nikhiltomar2712/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -6583,6 +6588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3389-minimum-operations-to-make-character-frequencies-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3389-minimum-operations-to-make-character-frequencies-equal) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3583-count-special-triplets](https://github.com/nikhiltomar2712/leetcode/tree/master/3583-count-special-triplets) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Iterator
 |  |
@@ -6639,6 +6645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/nikhiltomar2712/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/nikhiltomar2712/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Rolling Hash
 |  |
