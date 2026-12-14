@@ -1188,6 +1188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3748-count-stable-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3748-count-stable-subarrays) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -2232,6 +2233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3728-stable-subarrays-with-equal-boundary-and-interior-sum) |
 | [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -4648,6 +4650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/nikhiltomar2712/leetcode/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nikhiltomar2712/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3870-count-commas-in-range) |
