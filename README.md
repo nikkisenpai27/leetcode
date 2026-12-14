@@ -1189,6 +1189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3748-count-stable-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3748-count-stable-subarrays) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -2907,6 +2908,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3585-find-weighted-median-node-in-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3585-find-weighted-median-node-in-tree) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3748-count-stable-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3748-count-stable-subarrays) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 ## Binary Tree
@@ -3592,6 +3594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/nikhiltomar2712/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Heap (Priority Queue)
@@ -4651,6 +4654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nikhiltomar2712/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3870-count-commas-in-range) |
@@ -5871,6 +5875,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3245-alternating-groups-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3245-alternating-groups-iii) |
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Segment Tree
 |  |
@@ -5910,6 +5915,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
+| [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Merge Sort
 |  |
