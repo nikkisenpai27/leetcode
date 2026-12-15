@@ -1191,6 +1191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
+| [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -4115,6 +4116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/nikhiltomar2712/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
+| [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
 |  |
@@ -5069,6 +5071,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/nikhiltomar2712/leetcode/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/nikhiltomar2712/leetcode/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
+| [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
@@ -6328,6 +6331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3748-count-stable-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3748-count-stable-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3903-smallest-stable-index-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
