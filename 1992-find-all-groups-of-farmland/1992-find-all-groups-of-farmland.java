@@ -1,22 +1,38 @@
 class Solution {
     public int[][] findFarmland(int[][] land) {
-        int m = land.length, n = land[0].length;
-        List<int[]> res = new ArrayList<>();
+        List<int[]> result = new ArrayList<>();
+        int m = land.length;
+        int n = land[0].length;
+
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
-                if (land[i][j] == 1) {
-                    int r2 = i, c2 = j;
-                    while (r2 + 1 < m && land[r2 + 1][j] == 1) r2++;
-                    while (c2 + 1 < n && land[i][c2 + 1] == 1) c2++;
-                    for (int x = i; x <= r2; x++) {
-                        for (int y = j; y <= c2; y++) {
-                            land[x][y] = 0;
-                        }
+                // A cell is the top-left corner of a farmland group if:
+                // - it is farmland (1)
+                // - its left neighbor (if any) is not farmland
+                // - its upper neighbor (if any) is not farmland
+                if (land[i][j] == 1 && 
+                    (j == 0 || land[i][j - 1] == 0) && 
+                    (i == 0 || land[i - 1][j] == 0)) {
+                    
+                    // Find the bottom-right corner
+                    int x = i;
+                    int y = j;
+                    
+                    // Extend downward
+                    while (x + 1 < m && land[x + 1][j] == 1) {
+                        x++;
                     }
-                    res.add(new int[]{i, j, r2, c2});
+                    
+                    // Extend rightward
+                    while (y + 1 < n && land[x][y + 1] == 1) {
+                        y++;
+                    }
+                    
+                    result.add(new int[]{i, j, x, y});
                 }
             }
         }
-        return res.toArray(new int[res.size()][]);
+        
+        return result.toArray(new int[result.size()][]);
     }
 }
