@@ -1193,6 +1193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3799-word-squares-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3799-word-squares-ii) |
+| [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -2917,6 +2918,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3748-count-stable-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3748-count-stable-subarrays) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
+| [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 ## Binary Tree
@@ -5078,6 +5080,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/nikhiltomar2712/leetcode/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
+| [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
@@ -5506,6 +5509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3630-partition-array-for-maximum-xor-and-and](https://github.com/nikhiltomar2712/leetcode/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nikhiltomar2712/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Geometry
@@ -5778,6 +5782,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/nikhiltomar2712/leetcode/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3685-subsequence-sum-after-capping-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhiltomar2712/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
