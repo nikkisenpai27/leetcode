@@ -1,41 +1,36 @@
 class Solution {
-    private int ans = Integer.MAX_VALUE;
-    private boolean[][][] memo;
-
     public int minCost(int[][] grid) {
-        int m = grid.length;
-        int n = grid[0].length;
-        // XOR values are bounded by 1024 (since grid values <= 1023)
-        memo = new boolean[m][n][1024];
-        dfs(grid, 0, 0, 0);
-        return ans;
-    }
+        int m = grid.length, n = grid[0].length;
+        final int MX = 1024;                     // all possible XORs are in [0, 1023]
 
-    private void dfs(int[][] grid, int i, int j, int currentXor) {
-        // Early exit if we already found the absolute minimum (0)
-        if (ans == 0) return;
+        // f[i][j][k] = true  ⇔  cell (i,j) is reachable with path-XOR == k
+        boolean[][][] f = new boolean[m][n][MX];
+        f[0][0][grid[0][0]] = true;
 
-        int m = grid.length;
-        int n = grid[0].length;
-        int newXor = currentXor ^ grid[i][j];
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (i == 0 && j == 0) continue;   // already initialised
 
-        // Memoization check: if this state was visited, skip
-        if (memo[i][j][newXor]) return;
-        memo[i][j][newXor] = true;
-
-        // If we reached the destination, update the answer
-        if (i == m - 1 && j == n - 1) {
-            ans = Math.min(ans, newXor);
-            return;
+                int x = grid[i][j];
+                for (int k = 0; k < MX; k++) {
+                    // come from above
+                    if (i > 0 && f[i - 1][j][k ^ x]) {
+                        f[i][j][k] = true;
+                    }
+                    // come from left
+                    if (j > 0 && f[i][j - 1][k ^ x]) {
+                        f[i][j][k] = true;
+                    }
+                }
+            }
         }
 
-        // Move Down
-        if (i + 1 < m) {
-            dfs(grid, i + 1, j, newXor);
+        // find the smallest reachable XOR at the destination
+        for (int k = 0; k < MX; k++) {
+            if (f[m - 1][n - 1][k]) {
+                return k;
+            }
         }
-        // Move Right
-        if (j + 1 < n) {
-            dfs(grid, i, j + 1, newXor);
-        }
+        return 0;   // never reached (there is always at least one path)
     }
 }
