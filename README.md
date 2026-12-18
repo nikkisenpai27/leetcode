@@ -1137,6 +1137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/nikhiltomar2712/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3488-closest-equal-element-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3488-closest-equal-element-queries) |
 | [3489-zero-array-transformation-iv](https://github.com/nikhiltomar2712/leetcode/tree/master/3489-zero-array-transformation-iv) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/nikhiltomar2712/leetcode/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -5060,6 +5061,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3458-select-k-disjoint-special-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/nikhiltomar2712/leetcode/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3489-zero-array-transformation-iv](https://github.com/nikhiltomar2712/leetcode/tree/master/3489-zero-array-transformation-iv) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3503-longest-palindrome-after-substring-concatenation-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3503-longest-palindrome-after-substring-concatenation-i) |
 | [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -6337,6 +6339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/nikhiltomar2712/leetcode/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3312-sorted-gcd-pair-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/nikhiltomar2712/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/nikhiltomar2712/leetcode/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
@@ -7538,4 +7541,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
