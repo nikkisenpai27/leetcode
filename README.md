@@ -5085,6 +5085,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3906-count-good-integers-on-a-grid-path](https://github.com/nikhiltomar2712/leetcode/tree/master/3906-count-good-integers-on-a-grid-path) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 ## Graph Theory
