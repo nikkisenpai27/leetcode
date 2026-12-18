@@ -1739,6 +1739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhiltomar2712/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
@@ -3614,6 +3615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3799-word-squares-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3799-word-squares-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -6643,6 +6645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3583-count-special-triplets](https://github.com/nikhiltomar2712/leetcode/tree/master/3583-count-special-triplets) |
 | [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Iterator
 |  |
 | ------- |
