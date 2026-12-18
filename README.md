@@ -1207,6 +1207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3911-k-th-smallest-remaining-even-integer-in-subarray-queries](https://github.com/nikhiltomar2712/leetcode/tree/master/3911-k-th-smallest-remaining-even-integer-in-subarray-queries) |
 | [3912-valid-elements-in-an-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -5093,6 +5094,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/nikhiltomar2712/leetcode/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3906-count-good-integers-on-a-grid-path](https://github.com/nikhiltomar2712/leetcode/tree/master/3906-count-good-integers-on-a-grid-path) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 ## Graph Theory
@@ -5948,6 +5950,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 ## Merge Sort
 |  |
 | ------- |
