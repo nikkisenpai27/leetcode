@@ -1208,6 +1208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3912-valid-elements-in-an-array](https://github.com/nikhiltomar2712/leetcode/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -3735,6 +3736,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Breadth-First Search
 |  |
@@ -5195,6 +5197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -5217,6 +5220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Simulation
 |  |
