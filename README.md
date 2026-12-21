@@ -1755,6 +1755,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Database
 |  |
 | ------- |
@@ -4708,6 +4709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Dynamic Programming
 |  |
 | ------- |
