@@ -1,87 +1,114 @@
-import java.util.*;
-
 class Solution {
+    private String s1, s2;
+    private Map<String, Boolean> memo;
+    
     public boolean possiblyEquals(String s1, String s2) {
-        Map<Integer, Boolean>[][] mem = new Map[s1.length() + 1][s2.length() + 1];
-        for (int i = 0; i <= s1.length(); ++i) {
-            for (int j = 0; j <= s2.length(); ++j) {
-                mem[i][j] = new HashMap<>();
-            }
-        }
-        return f(s1, s2, 0, 0, 0, mem);
+        this.s1 = s1;
+        this.s2 = s2;
+        this.memo = new HashMap<>();
+        return dfs(0, 0, 0);
     }
-
-    // Returns true if s1[i..] can match s2[j..] given the current length difference.
-    // paddingDiff > 0 means s1 has already "consumed" more characters than s2
-    // (s2 needs to catch up). paddingDiff < 0 means the opposite.
-    private boolean f(String s1, String s2, int i, int j, int paddingDiff,
-                      Map<Integer, Boolean>[][] mem) {
-        if (mem[i][j].containsKey(paddingDiff)) {
-            return mem[i][j].get(paddingDiff);
-        }
+    
+    private boolean dfs(int i, int j, int diff) {
+        // If both strings are exhausted
         if (i == s1.length() && j == s2.length()) {
-            return paddingDiff == 0;
+            return diff == 0;
         }
-
-        if (i < s1.length() && Character.isDigit(s1.charAt(i))) {
-            // Parse consecutive digits in s1 and try every possible way to split them.
-            int nextLetterIndex = getNextLetterIndex(s1, i);
-            for (int num : getNums(s1.substring(i, nextLetterIndex))) {
-                if (f(s1, s2, nextLetterIndex, j, paddingDiff + num, mem)) {
-                    return true;
-                }
-            }
-        } else if (j < s2.length() && Character.isDigit(s2.charAt(j))) {
-            // Parse consecutive digits in s2 and try every possible way to split them.
-            int nextLetterIndex = getNextLetterIndex(s2, j);
-            for (int num : getNums(s2.substring(j, nextLetterIndex))) {
-                if (f(s1, s2, i, nextLetterIndex, paddingDiff - num, mem)) {
-                    return true;
-                }
-            }
-        } else if (paddingDiff > 0) {
-            // s1 is ahead → consume one character from s2.
+        
+        String key = i + "," + j + "," + diff;
+        if (memo.containsKey(key)) {
+            return memo.get(key);
+        }
+        
+        boolean result = false;
+        
+        if (diff > 0) {
+            // s1 is ahead, need to consume from s2
             if (j < s2.length()) {
-                return f(s1, s2, i, j + 1, paddingDiff - 1, mem);
+                if (Character.isDigit(s2.charAt(j))) {
+                    // Parse number from s2
+                    int num = 0;
+                    for (int k = j; k < s2.length() && Character.isDigit(s2.charAt(k)) && k < j + 3; k++) {
+                        num = num * 10 + (s2.charAt(k) - '0');
+                        if (dfs(i, k + 1, diff - num)) {
+                            result = true;
+                            break;
+                        }
+                    }
+                } else {
+                    // Consume single letter from s2
+                    result = dfs(i, j + 1, diff - 1);
+                }
             }
-        } else if (paddingDiff < 0) {
-            // s2 is ahead → consume one character from s1.
+        } else if (diff < 0) {
+            // s2 is ahead, need to consume from s1
             if (i < s1.length()) {
-                return f(s1, s2, i + 1, j, paddingDiff + 1, mem);
+                if (Character.isDigit(s1.charAt(i))) {
+                    // Parse number from s1
+                    int num = 0;
+                    for (int k = i; k < s1.length() && Character.isDigit(s1.charAt(k)) && k < i + 3; k++) {
+                        num = num * 10 + (s1.charAt(k) - '0');
+                        if (dfs(k + 1, j, diff + num)) {
+                            result = true;
+                            break;
+                        }
+                    }
+                } else {
+                    // Consume single letter from s1
+                    result = dfs(i + 1, j, diff + 1);
+                }
             }
-        } else { // paddingDiff == 0
-            // Both sides are balanced → the next characters must be equal letters.
-            if (i < s1.length() && j < s2.length() && s1.charAt(i) == s2.charAt(j)) {
-                return f(s1, s2, i + 1, j + 1, 0, mem);
+        } else {
+            // diff == 0: both are at same position
+            if (i < s1.length() && j < s2.length()) {
+                char c1 = s1.charAt(i);
+                char c2 = s2.charAt(j);
+                
+                if (Character.isDigit(c1) && Character.isDigit(c2)) {
+                    // Number vs Number: parse both and try all combinations
+                    int num1 = 0;
+                    for (int k1 = i; k1 < s1.length() && Character.isDigit(s1.charAt(k1)) && k1 < i + 3; k1++) {
+                        num1 = num1 * 10 + (s1.charAt(k1) - '0');
+                        int num2 = 0;
+                        for (int k2 = j; k2 < s2.length() && Character.isDigit(s2.charAt(k2)) && k2 < j + 3; k2++) {
+                            num2 = num2 * 10 + (s2.charAt(k2) - '0');
+                            if (dfs(k1 + 1, k2 + 1, num1 - num2)) {
+                                result = true;
+                                break;
+                            }
+                        }
+                        if (result) break;
+                    }
+                } else if (Character.isDigit(c1)) {
+                    // Number vs Letter: consume from s1's number
+                    int num1 = 0;
+                    for (int k1 = i; k1 < s1.length() && Character.isDigit(s1.charAt(k1)) && k1 < i + 3; k1++) {
+                        num1 = num1 * 10 + (s1.charAt(k1) - '0');
+                        if (dfs(k1 + 1, j + 1, num1 - 1)) {
+                            result = true;
+                            break;
+                        }
+                    }
+                } else if (Character.isDigit(c2)) {
+                    // Letter vs Number: consume from s2's number
+                    int num2 = 0;
+                    for (int k2 = j; k2 < s2.length() && Character.isDigit(s2.charAt(k2)) && k2 < j + 3; k2++) {
+                        num2 = num2 * 10 + (s2.charAt(k2) - '0');
+                        if (dfs(i + 1, k2 + 1, 1 - num2)) {
+                            result = true;
+                            break;
+                        }
+                    }
+                } else {
+                    // Letter vs Letter: must match
+                    if (c1 == c2) {
+                        result = dfs(i + 1, j + 1, 0);
+                    }
+                }
             }
         }
-
-        mem[i][j].put(paddingDiff, false);
-        return false;
-    }
-
-    private int getNextLetterIndex(String s, int i) {
-        int j = i;
-        while (j < s.length() && Character.isDigit(s.charAt(j))) {
-            ++j;
-        }
-        return j;
-    }
-
-    // All possible lengths a digit string of length ≤ 3 can represent.
-    // e.g. "12" → {12, 1+2}
-    //      "123" → {123, 1+23, 12+3, 1+2+3}
-    private List<Integer> getNums(String s) {
-        List<Integer> nums = new ArrayList<>();
-        nums.add(Integer.parseInt(s));
-        if (s.length() == 2) {
-            nums.add(Integer.parseInt(s.substring(0, 1)) + Integer.parseInt(s.substring(1, 2)));
-        } else if (s.length() == 3) {
-            nums.add(Integer.parseInt(s.substring(0, 1)) + Integer.parseInt(s.substring(1, 3)));
-            nums.add(Integer.parseInt(s.substring(0, 2)) + Integer.parseInt(s.substring(2, 3)));
-            nums.add(Integer.parseInt(s.substring(0, 1)) + Integer.parseInt(s.substring(1, 2))
-                    + Integer.parseInt(s.substring(2, 3)));
-        }
-        return nums;
+        
+        memo.put(key, result);
+        return result;
     }
 }
