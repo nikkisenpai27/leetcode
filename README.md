@@ -1213,6 +1213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## String
 |  |
 | ------- |
@@ -2251,6 +2252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3731-find-missing-elements) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## Sliding Window
 |  |
 | ------- |
@@ -3317,6 +3319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3800-minimum-cost-to-make-two-binary-strings-equal](https://github.com/nikhiltomar2712/leetcode/tree/master/3800-minimum-cost-to-make-two-binary-strings-equal) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## Sorting
 |  |
 | ------- |
@@ -3620,6 +3623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -3737,6 +3741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Breadth-First Search
 |  |
@@ -5914,6 +5919,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3624-number-of-integers-with-popcount-depth-equal-to-k-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3624-number-of-integers-with-popcount-depth-equal-to-k-ii) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## Segment Tree
 |  |
 | ------- |
@@ -6006,6 +6012,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3245-alternating-groups-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/3245-alternating-groups-iii) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3590-kth-smallest-path-xor-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3590-kth-smallest-path-xor-sum) |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 ## Interactive
 |  |
 | ------- |
