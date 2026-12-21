@@ -1221,6 +1221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## String
 |  |
 | ------- |
@@ -4710,6 +4711,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -5369,6 +5371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3703-remove-k-balanced-substrings](https://github.com/nikhiltomar2712/leetcode/tree/master/3703-remove-k-balanced-substrings) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Topological Sort
 |  |
 | ------- |
