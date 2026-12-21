@@ -1216,6 +1216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nikhiltomar2712/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
+| [3978-unique-middle-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3978-unique-middle-element) |
 ## String
 |  |
 | ------- |
@@ -6670,6 +6671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
+| [3978-unique-middle-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3978-unique-middle-element) |
 ## Iterator
 |  |
 | ------- |
