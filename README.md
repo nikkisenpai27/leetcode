@@ -1750,6 +1750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
 |  |
@@ -5116,6 +5117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 | [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 ## Graph Theory
 |  |
 | ------- |
@@ -6389,6 +6391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nikhiltomar2712/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 ## Combinatorics
 |  |
 | ------- |
