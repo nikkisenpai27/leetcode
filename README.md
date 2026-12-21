@@ -1218,6 +1218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 | [3978-unique-middle-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3978-unique-middle-element) |
 | [3979-maximum-valid-pair-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3979-maximum-valid-pair-sum) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## String
 |  |
 | ------- |
@@ -4702,6 +4703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Dynamic Programming
 |  |
 | ------- |
