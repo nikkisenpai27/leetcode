@@ -1223,6 +1223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
+| [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 ## String
 |  |
 | ------- |
@@ -4160,6 +4161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
+| [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 ## Stack
 |  |
 | ------- |
@@ -5132,6 +5134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
+| [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 ## Graph Theory
 |  |
 | ------- |
