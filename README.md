@@ -4696,6 +4696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -5109,6 +5110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
+| [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
 ## Graph Theory
 |  |
 | ------- |
