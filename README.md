@@ -1749,6 +1749,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhiltomar2712/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
 |  |
@@ -3326,6 +3327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/nikhiltomar2712/leetcode/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 ## Sorting
 |  |
 | ------- |
@@ -5113,6 +5115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 | [3966-count-good-integers-in-a-range](https://github.com/nikhiltomar2712/leetcode/tree/master/3966-count-good-integers-in-a-range) |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 ## Graph Theory
 |  |
 | ------- |
