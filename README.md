@@ -1215,6 +1215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nikhiltomar2712/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 ## String
 |  |
 | ------- |
@@ -2502,6 +2503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -2710,6 +2712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -5105,6 +5108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 ## Graph Theory
 |  |
 | ------- |
