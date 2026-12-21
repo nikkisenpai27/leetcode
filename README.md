@@ -1217,6 +1217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nikhiltomar2712/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
 | [3978-unique-middle-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3978-unique-middle-element) |
+| [3979-maximum-valid-pair-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## String
 |  |
 | ------- |
@@ -5656,6 +5657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3799-word-squares-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3799-word-squares-ii) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3979-maximum-valid-pair-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Two Pointers
 |  |
 | ------- |
