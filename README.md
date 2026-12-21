@@ -1222,6 +1222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 ## String
 |  |
 | ------- |
@@ -4158,6 +4159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/nikhiltomar2712/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3797-count-routes-to-climb-a-rectangular-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3797-count-routes-to-climb-a-rectangular-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 ## Stack
 |  |
 | ------- |
@@ -4712,6 +4714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -6436,6 +6439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3405-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 ## Reservoir Sampling
 |  |
 | ------- |
