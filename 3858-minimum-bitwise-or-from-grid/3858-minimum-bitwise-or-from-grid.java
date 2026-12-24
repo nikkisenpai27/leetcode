@@ -1,0 +1,30 @@
+class Solution {
+    public int minimumOR(int[][] grid) {
+        int mx = 0;
+        for (int[] row : grid) {
+            for (int x : row) {
+                mx = Math.max(mx, x);
+            }
+        }
+        int m = 32 - Integer.numberOfLeadingZeros(mx); // number of bits needed
+        int ans = 0;
+
+        for (int i = m - 1; i >= 0; i--) {
+            int mask = ans | ((1 << i) - 1); // allow lower bits, try keeping bit i = 0
+            for (int[] row : grid) {
+                boolean found = false;
+                for (int x : row) {
+                    if ((x | mask) == mask) { // x has no bits outside mask
+                        found = true;
+                        break;
+                    }
+                }
+                if (!found) {
+                    ans |= 1 << i; // bit i is unavoidable
+                    break;
+                }
+            }
+        }
+        return ans;
+    }
+}
