@@ -4725,6 +4725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
+| [4002-count-valid-sequences](https://github.com/nikhiltomar2712/leetcode/tree/master/4002-count-valid-sequences) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -6453,6 +6454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
+| [4002-count-valid-sequences](https://github.com/nikhiltomar2712/leetcode/tree/master/4002-count-valid-sequences) |
 ## Reservoir Sampling
 |  |
 | ------- |
