@@ -1226,6 +1226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 | [4001-aggregate-two-time-series](https://github.com/nikhiltomar2712/leetcode/tree/master/4001-aggregate-two-time-series) |
+| [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 ## String
 |  |
 | ------- |
@@ -3767,6 +3768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -4170,6 +4172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
+| [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 ## Stack
 |  |
 | ------- |
@@ -5244,6 +5247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 ## Shortest Path
 |  |
 | ------- |
@@ -5267,6 +5271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nikhiltomar2712/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 ## Simulation
 |  |
 | ------- |
