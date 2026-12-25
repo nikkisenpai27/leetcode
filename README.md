@@ -1225,6 +1225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
+| [4001-aggregate-two-time-series](https://github.com/nikhiltomar2712/leetcode/tree/master/4001-aggregate-two-time-series) |
 ## String
 |  |
 | ------- |
@@ -5851,6 +5852,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhiltomar2712/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
+| [4001-aggregate-two-time-series](https://github.com/nikhiltomar2712/leetcode/tree/master/4001-aggregate-two-time-series) |
 ## Memoization
 |  |
 | ------- |
