@@ -1229,6 +1229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/nikhiltomar2712/leetcode/tree/master/4009-minimum-possible-maximum-waiting-time) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## String
 |  |
 | ------- |
@@ -5948,6 +5949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -5976,6 +5978,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Segment Tree
 |  |
 | ------- |
@@ -6017,6 +6020,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/nikhiltomar2712/leetcode/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Merge Sort
 |  |
 | ------- |
@@ -6027,6 +6031,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/nikhiltomar2712/leetcode/tree/master/0912-sort-an-array) |
 | [1649-create-sorted-array-through-instructions](https://github.com/nikhiltomar2712/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Ordered Set
 |  |
 | ------- |
@@ -6434,6 +6439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nikhiltomar2712/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Combinatorics
 |  |
 | ------- |
