@@ -1235,6 +1235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4015-weighted-sum-of-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/4015-weighted-sum-of-a-tree) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
+| [4017-peaks-in-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4017-peaks-in-array-ii) |
 ## String
 |  |
 | ------- |
@@ -5965,6 +5966,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4017-peaks-in-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4017-peaks-in-array-ii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -6038,6 +6040,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/nikhiltomar2712/leetcode/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4017-peaks-in-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4017-peaks-in-array-ii) |
 ## Merge Sort
 |  |
 | ------- |
