@@ -1228,6 +1228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4001-aggregate-two-time-series](https://github.com/nikhiltomar2712/leetcode/tree/master/4001-aggregate-two-time-series) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/nikhiltomar2712/leetcode/tree/master/4009-minimum-possible-maximum-waiting-time) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## String
 |  |
 | ------- |
@@ -4730,6 +4731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/nikhiltomar2712/leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [4002-count-valid-sequences](https://github.com/nikhiltomar2712/leetcode/tree/master/4002-count-valid-sequences) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -5699,6 +5701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/nikhiltomar2712/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3979-maximum-valid-pair-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Two Pointers
 |  |
 | ------- |
@@ -6780,6 +6783,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3715-sum-of-perfect-square-ancestors](https://github.com/nikhiltomar2712/leetcode/tree/master/3715-sum-of-perfect-square-ancestors) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Rolling Hash
 |  |
 | ------- |
