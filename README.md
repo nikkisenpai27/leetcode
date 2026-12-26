@@ -1230,6 +1230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/nikhiltomar2712/leetcode/tree/master/4009-minimum-possible-maximum-waiting-time) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
+| [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 ## String
 |  |
 | ------- |
@@ -2956,6 +2957,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
+| [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 ## Binary Tree
 |  |
 | ------- |
@@ -6440,6 +6442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
+| [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 ## Combinatorics
 |  |
 | ------- |
