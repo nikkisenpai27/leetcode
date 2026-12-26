@@ -1234,6 +1234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4015-weighted-sum-of-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/4015-weighted-sum-of-a-tree) |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 ## String
 |  |
 | ------- |
@@ -2963,6 +2964,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 ## Binary Tree
 |  |
 | ------- |
@@ -4185,6 +4187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 ## Stack
 |  |
 | ------- |
@@ -5161,6 +5164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/nikhiltomar2712/leetcode/tree/master/4009-minimum-possible-maximum-waiting-time) |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 ## Graph Theory
 |  |
 | ------- |
