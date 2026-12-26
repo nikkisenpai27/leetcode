@@ -1233,6 +1233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
+| [4015-weighted-sum-of-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/4015-weighted-sum-of-a-tree) |
 ## String
 |  |
 | ------- |
@@ -2526,6 +2527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
+| [4015-weighted-sum-of-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/4015-weighted-sum-of-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -2735,6 +2737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3965-finish-time-of-tasks-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3965-finish-time-of-tasks-i) |
+| [4015-weighted-sum-of-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/4015-weighted-sum-of-a-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
