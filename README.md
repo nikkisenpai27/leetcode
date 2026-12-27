@@ -1239,6 +1239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4023-elevator-requests-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4023-elevator-requests-ii) |
 | [4024-nearest-available-drone](https://github.com/nikhiltomar2712/leetcode/tree/master/4024-nearest-available-drone) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
+| [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 ## String
 |  |
 | ------- |
@@ -3672,6 +3673,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4023-elevator-requests-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4023-elevator-requests-ii) |
+| [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -5176,6 +5178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/nikhiltomar2712/leetcode/tree/master/4009-minimum-possible-maximum-waiting-time) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 | [4023-elevator-requests-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4023-elevator-requests-ii) |
+| [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -5610,6 +5613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhiltomar2712/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3858-minimum-bitwise-or-from-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 ## Geometry
 |  |
 | ------- |
@@ -6548,6 +6552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3149-find-the-minimum-cost-array-permutation](https://github.com/nikhiltomar2712/leetcode/tree/master/3149-find-the-minimum-cost-array-permutation) |
 | [3283-maximum-number-of-moves-to-kill-all-pawns](https://github.com/nikhiltomar2712/leetcode/tree/master/3283-maximum-number-of-moves-to-kill-all-pawns) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/nikhiltomar2712/leetcode/tree/master/3594-minimum-time-to-transport-all-individuals) |
+| [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 ## Design
 |  |
 | ------- |
