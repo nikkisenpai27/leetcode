@@ -1237,6 +1237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 | [4017-peaks-in-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4017-peaks-in-array-ii) |
 | [4023-elevator-requests-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4023-elevator-requests-ii) |
+| [4024-nearest-available-drone](https://github.com/nikhiltomar2712/leetcode/tree/master/4024-nearest-available-drone) |
 ## String
 |  |
 | ------- |
@@ -5722,6 +5723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3979-maximum-valid-pair-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [3984-divisible-game](https://github.com/nikhiltomar2712/leetcode/tree/master/3984-divisible-game) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4024-nearest-available-drone](https://github.com/nikhiltomar2712/leetcode/tree/master/4024-nearest-available-drone) |
 ## Two Pointers
 |  |
 | ------- |
