@@ -1775,6 +1775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/nikhiltomar2712/leetcode/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nikhiltomar2712/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [4026-maximum-gap-between-stations](https://github.com/nikhiltomar2712/leetcode/tree/master/4026-maximum-gap-between-stations) |
 ## Database
 |  |
 | ------- |
@@ -3363,6 +3364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
+| [4026-maximum-gap-between-stations](https://github.com/nikhiltomar2712/leetcode/tree/master/4026-maximum-gap-between-stations) |
 ## Sorting
 |  |
 | ------- |
@@ -5889,6 +5891,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3983-subsequence-after-one-replacement](https://github.com/nikhiltomar2712/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 | [4001-aggregate-two-time-series](https://github.com/nikhiltomar2712/leetcode/tree/master/4001-aggregate-two-time-series) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
+| [4026-maximum-gap-between-stations](https://github.com/nikhiltomar2712/leetcode/tree/master/4026-maximum-gap-between-stations) |
 ## Memoization
 |  |
 | ------- |
