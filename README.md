@@ -2966,6 +2966,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3985-palindromic-subarray-sum](https://github.com/nikhiltomar2712/leetcode/tree/master/3985-palindromic-subarray-sum) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/nikhiltomar2712/leetcode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
+| [4022-k-th-digit-in-infinite-string](https://github.com/nikhiltomar2712/leetcode/tree/master/4022-k-th-digit-in-infinite-string) |
 ## Binary Tree
 |  |
 | ------- |
@@ -4746,6 +4747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/nikhiltomar2712/leetcode/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [4002-count-valid-sequences](https://github.com/nikhiltomar2712/leetcode/tree/master/4002-count-valid-sequences) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nikhiltomar2712/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4022-k-th-digit-in-infinite-string](https://github.com/nikhiltomar2712/leetcode/tree/master/4022-k-th-digit-in-infinite-string) |
 ## Dynamic Programming
 |  |
 | ------- |
