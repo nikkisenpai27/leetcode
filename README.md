@@ -1238,6 +1238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4017-peaks-in-array-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4017-peaks-in-array-ii) |
 | [4023-elevator-requests-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/4023-elevator-requests-ii) |
 | [4024-nearest-available-drone](https://github.com/nikhiltomar2712/leetcode/tree/master/4024-nearest-available-drone) |
+| [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 ## String
 |  |
 | ------- |
@@ -3361,6 +3362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/nikhiltomar2712/leetcode/tree/master/3980-minimum-operations-to-transform-binary-string) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/nikhiltomar2712/leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
+| [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 ## Sorting
 |  |
 | ------- |
