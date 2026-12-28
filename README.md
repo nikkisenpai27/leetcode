@@ -1240,6 +1240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4024-nearest-available-drone](https://github.com/nikhiltomar2712/leetcode/tree/master/4024-nearest-available-drone) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## String
 |  |
 | ------- |
@@ -3794,6 +3795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -4199,6 +4201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3989-maximum-consistent-columns-in-a-grid](https://github.com/nikhiltomar2712/leetcode/tree/master/3989-maximum-consistent-columns-in-a-grid) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/nikhiltomar2712/leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Stack
 |  |
 | ------- |
@@ -5280,6 +5283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Shortest Path
 |  |
 | ------- |
@@ -5304,6 +5308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/nikhiltomar2712/leetcode/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhiltomar2712/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4003-minimum-cost-path-with-alternating-directions-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4003-minimum-cost-path-with-alternating-directions-iii) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Simulation
 |  |
 | ------- |
