@@ -1242,6 +1242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/nikhiltomar2712/leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4027-elevator-requests-iii](https://github.com/nikhiltomar2712/leetcode/tree/master/4027-elevator-requests-iii) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nikhiltomar2712/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4107-count-valid-suffix-sorts-i) |
 ## String
 |  |
 | ------- |
@@ -2287,6 +2288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/nikhiltomar2712/leetcode/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3934-smallest-unique-subarray](https://github.com/nikhiltomar2712/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/nikhiltomar2712/leetcode/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -6782,6 +6784,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhiltomar2712/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3913-sort-vowels-by-frequency](https://github.com/nikhiltomar2712/leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [3978-unique-middle-element](https://github.com/nikhiltomar2712/leetcode/tree/master/3978-unique-middle-element) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/nikhiltomar2712/leetcode/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Iterator
 |  |
 | ------- |
